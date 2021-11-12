@@ -2,7 +2,7 @@
 
 ## Action
 
-* [image_actions](https://github.com/OpenLitterMap/react-native/wiki/images_action.js)
+* [images_action](https://github.com/OpenLitterMap/react-native/wiki/images_action.js)
   * [addImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#addimage)
 
 ## Reducer
