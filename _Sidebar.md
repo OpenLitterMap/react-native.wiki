@@ -7,5 +7,5 @@
 
 ## Reducer
 
-* [image_reducer](https://github.com/OpenLitterMap/react-native/wiki/image_reducer)
+* [images_reducer](https://github.com/OpenLitterMap/react-native/wiki/image_reducer)
   * [ADD_IMAGE](https://github.com/OpenLitterMap/react-native/wiki/reducers#add_image)
