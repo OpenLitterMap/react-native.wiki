@@ -1,9 +1,11 @@
-## action
+## [Home](https://github.com/OpenLitterMap/react-native/wiki)
+
+## Action
 
 * [image_actions](https://github.com/OpenLitterMap/react-native/wiki/images_action.js)
   * [addImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#addimage)
 
-## reducer
+## Reducer
 
 * [image_reducer](https://github.com/OpenLitterMap/react-native/wiki/image_reducer)
   * [ADD_IMAGE](https://github.com/OpenLitterMap/react-native/wiki/reducers#add_image)
