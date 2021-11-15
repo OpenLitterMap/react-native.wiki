@@ -7,7 +7,7 @@ There are three types of images in app :
 * `GALLERY` - These are geotagged images imported from phone gallery.
 * `WEB` - These are images uploaded from OLM website but not yet tagged.
 
-## addImage
+## addImages
 Action to add images to state.
 
 **Params**
