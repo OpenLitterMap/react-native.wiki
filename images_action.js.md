@@ -15,3 +15,12 @@ Action to add images to state.
 * `type` - `CAMERA` || `GALLERY` || `WEB`
 * `pickedUp` - `{boolean}` Default user setting if litter is picked up or still there.
 
+## addTagToImage
+Action to add one tag to an image.
+
+**Params**
+* `payload` - object with following shape.
+    * `tag`
+    * `currentIndex`
+    * `quantityChanged`
+
