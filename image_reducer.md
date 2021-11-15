@@ -2,7 +2,7 @@
 
 This file contains all the redux reducers for images. [Immer](https://immerjs.github.io/immer/) is used to handle immutable state.
 
-### ADD_IMAGE
+### ADD_IMAGES
 
 * Map through `action.payload.images`
 * If `action.payload.type` is `CAMERA || GALLERY` the shape of image object is same
