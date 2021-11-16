@@ -24,3 +24,28 @@ Action to add one tag to an image.
     * `currentIndex`
     * `quantityChanged`
 
+## checkForImagesOnWeb
+Action to get images uploaded from website but not yet tagged. Called in `HomeScreen.js` 
+- Makes a `GET` request to api endpoint `/api/v2/photos/web/index`
+- if success and untagged photos exist add it to state.
+- dispatch with `type: ADD_IMAGES` &
+```js
+payload: {
+   images: photos, // photos is array of untagged images from api response
+   type: 'WEB',
+   picked_up
+}
+```
+
+**Params**
+* `token` - JWT token stored in redux state.
+* `picked_up` - default user setting if litter is picked_up or not
+
+## decrementSelected
+Decrement the count of photos selected for deletion. Called in `HomeScreen.js`
+
+## deleteImage
+Action to delete image by id
+
+**Params**
+* `id` - {number} the id of the image in state `imagesArray`
