@@ -12,7 +12,9 @@
   * [deselectAllImages](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#deselectallimages)
   * [deleteWebImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#deletewebimage)
 </details>
-## Reducer
 
+<details>
+<summary>Reducer</summary>
 * [images_reducer](https://github.com/OpenLitterMap/react-native/wiki/image_reducer)
   * [ADD_IMAGE](https://github.com/OpenLitterMap/react-native/wiki/image_reducer#add_image)
+</details>
