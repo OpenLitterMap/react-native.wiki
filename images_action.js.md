@@ -43,9 +43,25 @@ payload: {
 
 ## decrementSelected
 Decrement the count of photos selected for deletion. Called in `HomeScreen.js`
+- dispatches `DECREMENT_SELECTED`
 
 ## deleteImage
-Action to delete image by id
+Action to delete image by id.
+- dispatches `DELETE_IMAGE` with payload `id`
 
 **Params**
 * `id` - {number} the id of the image in state `imagesArray`
+
+## deselectAllImages
+Change `selected` property to false on all the photos in state `imagesArray`
+- dispatches `DESELECT_ALL_IMAGES`
+
+## deleteWebImage
+Delete WEB image based on the `photoId`
+- Makes a `DELETE` request on api endpoint `/api/photos/delete` and send `params: { photoId }`.
+- If success remove the image from state, dispatch `DELETE_IMAGE` with payload `id`
+
+**Params**
+* `token` - JWT token stored in redux state.
+* `photoId` - image id in db
+* `id` - image id in state `imagesArray`
