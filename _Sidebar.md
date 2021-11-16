@@ -4,6 +4,11 @@
 
 * [images_action](https://github.com/OpenLitterMap/react-native/wiki/images_action.js)
   * [addImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#addimage)
+  * [addTagToImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#addtagtoimage)
+  * [decrementSelected](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#decrementselected)
+  * [deleteImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#deleteimage)
+  * [deselectAllImages](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#deselectallimages)
+  * [deleteWebImage](https://github.com/OpenLitterMap/react-native/wiki/images_action.js#deletewebimage)
 
 ## Reducer
 
