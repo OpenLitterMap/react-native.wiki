@@ -2,6 +2,7 @@
 
 - Init
   - [App.tsx](https://github.com/OpenLitterMap/react-native/wiki/App.tsx)
+    - [mainRoutes.js](https://github.com/OpenLitterMap/react-native/wiki/mainRoutes.js)
 
 
 <details>
