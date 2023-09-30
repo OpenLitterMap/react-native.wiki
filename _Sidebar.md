@@ -1,5 +1,8 @@
 ## [Home](https://github.com/OpenLitterMap/react-native/wiki)
 
+- Init
+  - (App.tsx)[#App.tsx]
+
 
 <details>
 <summary>Action</summary>
