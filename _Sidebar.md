@@ -1,7 +1,7 @@
 ## [Home](https://github.com/OpenLitterMap/react-native/wiki)
 
 - Init
-  - (App.tsx)[#App.tsx]
+  - [App.tsx](https://github.com/OpenLitterMap/react-native/wiki/App.tsx)
 
 
 <details>
