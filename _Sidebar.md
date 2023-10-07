@@ -6,7 +6,7 @@
 
 - Navigation Stacks
   - [AuthStack](https://github.com/OpenLitterMap/react-native/wiki/AuthStack)
-  - TabRoutes
+  - [TabRoutes](https://github.com/OpenLitterMap/react-native/wiki/TabRoutes)
   - GalleryScreen
   - SettingsScreen
   - PermissionStack
