@@ -5,7 +5,7 @@
     - [mainRoutes.js](https://github.com/OpenLitterMap/react-native/wiki/mainRoutes.js)
 
 - Navigation Stacks
-  - AuthStack
+  - [AuthStack](https://github.com/OpenLitterMap/react-native/wiki/AuthStack)
   - TabRoutes
   - GalleryScreen
   - SettingsScreen
