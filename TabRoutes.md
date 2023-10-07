@@ -2,10 +2,13 @@ When Authenticated, this is the main component that navigates between the authen
 
 These include
 
-- Home
-  - Open Gallery
-  - Select images to tag/delete
-  - Upload selected/tagged images
+- Home (HomeScreen.js) 
+  - First screen that gets run after Login
+  - checkGalleryPermission in componentDidMount
+  - Actions include:
+    - Open Gallery to import geotagged photos from the device to app
+    - Select images to tag/delete
+    - Upload selected/tagged images
 
 - Teams
   - View top teams / all teams
