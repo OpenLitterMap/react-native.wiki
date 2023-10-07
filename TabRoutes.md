@@ -4,7 +4,8 @@ These include
 
 - Home (HomeScreen.js) 
   - First screen that gets run after Login
-  - checkGalleryPermission in componentDidMount
+  - checks for new app version
+  - checkGalleryPermission in componentDidMount to request access to photos
   - Actions include:
     - Open Gallery to import geotagged photos from the device to app
     - Select images to tag/delete
